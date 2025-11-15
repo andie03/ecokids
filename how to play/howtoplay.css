@@ -1,0 +1,89 @@
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+
+html, body { height:100%; width:100%; font-family: 'Luckiest Guy', cursive; overflow:hidden; position:relative; }
+body::before {
+  content:"";
+  position:fixed;
+  inset:0;
+  background-image: var(--bg);
+  background-size: cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  z-index:0;
+  transform:scale(1.03);
+}
+
+
+#nameDisplay {
+  position:absolute;
+  top:20px;
+  left:20px;
+  font-size:1.5em;
+  color:#FAAB87;
+  z-index:2;
+}
+
+
+#howtoText {
+  position:absolute;
+  top:20px;
+  left:50%;
+  transform:translateX(-50%);
+  font-size:2.8em; 
+  color:#faab87;
+  z-index:2;
+  text-align:center;
+}
+
+
+.instruction-box {
+  position:absolute;
+  padding:28px;
+  border-radius:14px;
+  background: rgb(157,187,39);
+  color:#3a3131;
+  z-index:2;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.18);
+  display:flex;
+  flex-direction:column;
+  min-width: 260px;
+  min-height: 180px;
+  max-height: 100vh;   
+  overflow-y: auto;   
+  text-align: center;
+  justify-content: center;
+}
+
+
+#instructionText { font-size:1.05em; line-height:1.6; margin-bottom:18px; white-space:pre-line; word-wrap:break-word; }
+.buttons { display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+button { background:rgb(136,200,230); color:black; border:none; padding:10px 20px; border-radius:10px; cursor:pointer; font-size:1em; flex:1 1 auto; }
+button:hover { background:#8cd0ee; }
+.hidden { display:none; }
+#secretText { margin-top:18px; font-style:italic; opacity:0.9; text-align:center; }
+
+
+
+
+@media (max-width:1024px){
+  .instruction-box { width:50%; padding:22px; }
+  #howtoText { font-size:2.2em; }
+  #nameDisplay { font-size:1.3em; }
+  #instructionText { font-size:1em; }
+}
+@media (max-width:768px){
+  .instruction-box { width:80%; right:10%; bottom:5%; padding:18px; }
+  #howtoText { font-size:1.8em; }
+  #nameDisplay { font-size:1.2em; }
+  #instructionText { font-size:0.95em; }
+  .buttons { flex-direction:column; gap:8px; }
+  button { flex:1 1 100%; }
+}
+@media (max-width:480px){
+  .instruction-box { width:90%; right:5%; bottom:5%; padding:16px; }
+  #howtoText { font-size:1.5em; }
+  #nameDisplay { font-size:1em; }
+  #instructionText { font-size:0.9em; }
+}

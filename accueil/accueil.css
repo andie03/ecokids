@@ -1,0 +1,103 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body, html {
+    height: 100%;
+    width: 100%;
+    font-family: 'Permanent Marker', cursive;
+    overflow: hidden; 
+}
+
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-image: url('ptgars.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 100% 100%; 
+    z-index: -1;
+}
+
+
+.container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 100%;
+    padding: 20px;
+}
+
+
+.content {
+    text-align: center;
+    background-color: #bae2fb; 
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    
+}
+
+
+.content h1 {
+    font-family: 'Luckiest Guy', cursive;
+    color: #FAAB87;
+    font-size: 3em;
+    margin-bottom: 15px;
+}
+
+
+.content p {
+    color: #3a3131;
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+
+#playButton {
+    background-color: #7ad275;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.2em;
+    border-radius: 10px;
+    cursor: pointer;
+    float: right;
+    justify-content: end;
+}
+
+
+#playButton:hover {
+    background-color: #218838;
+}
+
+
+@media (max-width: 768px) {
+    .container {
+        justify-content: center;
+        padding: 10px;
+    }
+
+    .content h1 {
+        font-size: 2em;
+    }
+
+    .content p {
+        font-size: 1em;
+    }
+
+    #playButton {
+        width: 100%;
+        float: none;
+    }
+}

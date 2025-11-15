@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: 'Comic Sans MS', cursive;
+  overflow: hidden;
+}
+
+
+body {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100%;
+}
+
+.character img {
+  width: 140px;
+  background: white;
+  border-radius: 50%;
+  padding: 8px;
+  margin-bottom: 20px;
+}
+
+.dialogue-box {
+  
+  background: #f0f5f4;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 35px;
+  width: 80%;
+  max-width: 600px;
+  border: 1px solid rgba(255,255,255,0.25);
+  text-align: center;
+  color:black;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   
+  align-items: center;  
+  
+}
+
+#question {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+  
+}
+
+.choices {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+button {
+  background-color: #5c5cb3;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1em;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45459a;
+}
+
+
+.result-container {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  padding: 20px;
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.left-box {
+  width: 50%;
+  height: calc(100% - 40px);
+  padding: 40px;
+  margin: 0;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: black;
+  font-size: 1.3em;
+  line-height: 1.6;
+  overflow-y: auto;
+}
+
+.hidden {
+  display: none;
+}
+
+
+@media (max-width: 768px) {
+  .left-box {
+    width: 100%;
+    height: 50%;
+  }
+}
+
+
+.next-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #FAAB87;
+  color: white;
+  border: none;
+  padding: 15px 28px;
+  border-radius: 12px;
+  font-size: 1.3em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+  z-index: 999;
+  font-family: "Luckiest Guy", cursive;
+}
+
+.next-button:hover {
+  transform: scale(1.06);
+  background-color: #ff9467;
+}
+
+.next-button:active {
+  transform: scale(0.95);
+}
+
+
+.result-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.result-buttons button {
+  padding: 10px 20px;
+  font-size: 1.1em;
+  border-radius: 10px;
+  border: none;
+  background-color: #FAAB87;
+  color: white;
+  cursor: pointer;
+}
+
+.result-buttons button:hover {
+  background-color: #ff9467;
+}
+
+
+.top-prev {
+  position: fixed; 
+  top: 20px;
+  right: 20px;
+  padding: 10px 18px;
+  font-size: 1em;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: #FAAB87;
+  color: white;
+  z-index: 9999; 
+}
+
+.top-prev:hover {
+  background-color: #ff9467;
+}
+

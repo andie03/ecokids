@@ -1,0 +1,86 @@
+body {
+  height: 100vh;
+  width: 100vw;
+  background: url('point.png') no-repeat center center/cover;
+  font-family: 'Comic Sans MS', cursive;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.score-container {
+  background: rgba(0,0,0,0.5);
+  border-radius: 20px;
+  padding: 20px;
+  max-width: 400px;
+  width: 90%;
+  max-height: 60vh;
+  overflow-y: auto;
+  text-align: center;
+}
+
+.score-box {
+  font-size: 1.4em;
+  color: #FAAB87;
+  margin-bottom: 15px;
+  word-wrap: break-word;
+}
+
+.message {
+  font-size: 1em;
+  color: white;
+  margin-top: 10px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 1em;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background-color: #FAAB87;
+  color: white;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #ff9467;
+  transform: scale(1.05);
+}
+
+
+.final-message {
+  background: rgba(0,0,0,0.6);
+  border-radius: 20px;
+  padding: 20px;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  margin-bottom: 20px;
+  color: white;
+}
+
+
+@media (max-width: 500px) {
+  .score-container, .final-message {
+    padding: 15px;
+    max-height: 70vh;
+  }
+  .score-box {
+    font-size: 1.2em;
+  }
+  .message {
+    font-size: 0.9em;
+  }
+  button {
+    padding: 8px 16px;
+    font-size: 0.9em;
+  }
+}
